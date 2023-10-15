@@ -10,5 +10,18 @@ Este projeto irá trazer vários benefícios tais como:
 * Facilita a gestão da residência;
 * Fornecer alojamento acessível e de qualidade para os estudantes.
 
+## Descrição dos stakeholders
+
+
+## Diagrama de Contexto
+
+
+
+## Componentes
+
+
+
+## Componentes Principais
+
 [[Regressar ao home|Home]]
 
