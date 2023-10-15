@@ -26,9 +26,18 @@ Para desenvolver este projeto, necessitamos do seguinte:
 
 ## Componentes
 
-
+* Estudante: O estudante terá de criar uma conta, para conseguir requisitar um alojamento.
+* Proprietário: Responsável por analisar os pedidos de alojamento.
+* Técnico: Terá de arranjar empresas para realizar todo o tipo de manutenções.
+* Administrador: Responsável pela base de dados e pelo desenvolvimento do projeto.
 
 ## Componentes Principais
+
+O website irá incluir:
+
+* Os alojamentos e as informações sobre os mesmos;
+* Registos de manutenção: Caso algum problema num alojamento o estudante poderá requisitar manutenção dos mesmos;
+* Os estudantes poderão adquirir os nossos serviços de excelência (sejam estes ginásio, serviços de limpeza e serviços de lavandaria).
 
 [[Regressar ao home|Home]]
 
