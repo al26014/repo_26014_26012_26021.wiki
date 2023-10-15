@@ -2,4 +2,4 @@
 
 Bem-vindo à wiki da Residência Universitária
 
-[[Link Text|Sprint 1]]
+[[Sprint 1|Sprint 1]]
