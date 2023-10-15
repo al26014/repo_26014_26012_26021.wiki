@@ -12,6 +12,12 @@ Este projeto irá trazer vários benefícios tais como:
 
 ## Descrição dos stakeholders
 
+Para desenvolver este projeto, necessitamos do seguinte:
+
+* Criar inquéritos para termos uma melhor ideia do que iremos desenvolver;
+* Arranjar uma equipa para o desenvolvimento do projeto (ou seja, do website);
+* Falar com diversas empresas que executem serviços de manutenção (Serviços Técnicos).
+
 
 ## Diagrama de Contexto
 
