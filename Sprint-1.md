@@ -8,6 +8,7 @@ Este projeto irá trazer vários benefícios tais como:
 
 * Torna mais fácil e eficaz o alojamento dos estudantes;
 * Facilita a gestão da residência;
+* Fornecer alojamento acessível e de qualidade para os estudantes.
 
 [[Regressar ao home|Home]]
 
