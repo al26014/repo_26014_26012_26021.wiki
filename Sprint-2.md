@@ -22,6 +22,8 @@ O processo termina quando o estudante é devidamente registrado, acomodado e pod
 
 
 ***
+![Captura de ecrã 2023-10-21 223325](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/c7974dc7-f4cc-4961-b389-7f564c2b9297)
+
 
 ## Diagrama UML
 ![Desktop Screenshot 2023 10 21 - 22 02 30 09](https://github.com/al26014/repo_26014_26012_26021/assets/120516305/f1887ba8-2246-4a1b-8368-31b8a5845853)
