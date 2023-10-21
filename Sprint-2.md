@@ -18,10 +18,10 @@ O processo termina quando o estudante é devidamente registrado, acomodado e pod
 
 ***
 
-# Diagrama BPMN
+## Diagrama BPMN
 
 
 ***
 
-# Diagrama UML
+## Diagrama UML
 [[Regressar ao home|Home]]
