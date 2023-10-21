@@ -28,18 +28,18 @@ O processo termina quando o estudante é devidamente registrado, acomodado e pod
 
 ## Definições:
 
-* **Estudante** - Utilizador que pode requisitar serviços e alojamento;
+* **Estudante**: Utilizador que pode requisitar serviços e alojamento;
 
-* **Pagamento** - Executado pelo estudante, após requisitar um serviço;
+* **Pagamento**: Executado pelo estudante, após requisitar um serviço;
 
-* **Proprietário** - Pessoa que gere os alojamentos e os pagamentos;
+* **Proprietário**: Pessoa que gere os alojamentos e os pagamentos;
 
-* **Pedido** - Efetuado pelo estudante para solicitar alojamento e serviços;
+* **Pedido**: Efetuado pelo estudante para solicitar alojamento e serviços;
 
-* **Alojamento** - Sitio onde o estudante irá residir;
+* **Alojamento**: Sitio onde o estudante irá residir;
 
-* **Serviço** - Regalias executadas pelo técnico, sendo exigidas pelo estudante;
+* **Serviço**: Regalias executadas pelo técnico, sendo exigidas pelo estudante;
 
-* **Técnico** - Trabalhador que gere e executa os serviços.
+* **Técnico**: Trabalhador que gere e executa os serviços.
 
 [[Regressar ao home|Home]]
