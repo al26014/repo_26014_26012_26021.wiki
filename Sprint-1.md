@@ -28,7 +28,7 @@ Para desenvolver este projeto, necessitamos do seguinte:
 
 * Estudante: O estudante terá de criar uma conta, para conseguir requisitar um alojamento.
 * Proprietário: Responsável por analisar os pedidos de alojamento.
-* Técnico: Terá de arranjar empresas para realizar todo o tipo de manutenções.
+* Técnico: Terá de arranjar empresas para realizar todo o tipo de manutenções e vai gerir todos os serviços de excelência.
 * Administrador: Responsável pela base de dados e pelo desenvolvimento do projeto.
 
 ## Componentes Principais
