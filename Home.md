@@ -4,4 +4,4 @@ Bem-vindo à wiki da Residência Universitária
 
 Sprint 1 - [[Visão do produto|Sprint 1]]
 
-Sprint 2 - [[Definição o negócio|Sprint 2]]
+Sprint 2 - [[Processos de Negócios|Sprint 2]]
