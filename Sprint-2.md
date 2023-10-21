@@ -16,4 +16,12 @@ Os estudantes terão de fazer o pagamento por todos os serviços de excelência.
 
 O processo termina quando o estudante é devidamente registrado, acomodado e pode acessar todos os serviços de excelência que requisitou ou pode terminar também quando este não é aceite.
 
+***
+
+# Diagrama BPMN
+
+
+***
+
+# Diagrama UML
 [[Regressar ao home|Home]]
