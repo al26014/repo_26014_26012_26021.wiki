@@ -2,6 +2,6 @@ Bem-vindo à wiki da Residência Universitária
 
 # Residência Universitária
 
-Sprint 1 - [[Ver projeto|Sprint 1]]
+Sprint 1 - [[Visão do produto|Sprint 1]]
 
-Sprint 2 - [[Ver processo de negócios|Sprint 2]]
+Sprint 2 - [[Definição o negócio|Sprint 2]]
