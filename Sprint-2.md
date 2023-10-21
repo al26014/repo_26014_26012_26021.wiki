@@ -1,1 +1,1 @@
-.
+[[Regressar ao home|Home]]
