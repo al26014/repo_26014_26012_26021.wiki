@@ -1,6 +1,7 @@
 # Modelo de Casos de Uso
 
 ## Diagrama de caso de uso de pedidos de reserva (UC1)
+![UC1](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/1abe9400-b173-4d4a-aaff-ed704d783137)
 
 
 
