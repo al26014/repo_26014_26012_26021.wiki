@@ -24,4 +24,17 @@ Descrição de cada caso de uso:
 * RN.05 - O pagamento da manutenção ao técnico só é efetuado após a realização do trabalho.
 * RN.06 - O estudante deve ter a opção de comunicar qualquer descontentamento da sua residência.
 
+## Requisitos Não Funcionais / RNF
+
+* RNF.01: O sistema deve ser capaz de responder dentro de 2 segundos, garantindo uma resposta rápida aos usuários. 
+
+* RNF.02: Os dados pessoais e financeiros dos usuários devem ser protegidos e cumprir as regulamentações de privacidade. 
+
+* RNF.03: O serviço deve estar disponível 24 horas por dia, 7 dias por semana. 
+
+* RNF.04: O sistema deve ser intuitivo e de fácil utilização.
+
+* RNF.05: O sistema deve ser capaz de lidar com picos de demanda durante períodos de alta temporada.
+
+
 [[Regressar ao home|Home]]
