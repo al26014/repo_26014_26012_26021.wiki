@@ -52,5 +52,15 @@ Descrição de cada caso de uso:
 
 * RNF.05: O sistema deve ser capaz de lidar com picos de demanda durante períodos de alta temporada.
 
+## Pressupostos e Restrições 
+
+PR.01 - Haverá um número suficiente de residências disponíveis para aluguel por parte dos proprietários ou parceiros imobiliários.
+
+PR.02 - Não existirão problemas financeiros do lado do estudante, assegurando que este consiga pagar pelo alojamento.
+ 
+PR.03 - Há uma restrição orçamentária que afeta o investimento disponível para desenvolvimento da plataforma e suporte ao cliente.
+ 
+PR.04 - Haverá uma comunicação eficaz com os proprietários das residências para garantir a precisão das informações nas listagens.
+
 
 [[Regressar ao home|Home]]
