@@ -10,6 +10,9 @@ Descrição de cada caso de uso:
 
 
 ## Diagrama de caso de uso de gestão de reservas (UC2)
+![Captura de ecrã 2023-11-05 191506](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/9b717868-561b-47e6-ac24-9c82ca6c8d5b)
+
+
 
 ## Diagrama de caso de uso de manutenção e gestão dos serviços de excelência (UC3)
 
