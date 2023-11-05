@@ -15,6 +15,8 @@ Descrição de cada caso de uso:
 
 
 ## Diagrama de caso de uso de manutenção e gestão dos serviços de excelência (UC3)
+![UC3](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/f54aa0b0-232d-46d1-9b2d-fbbc1684ff92)
+
 
 ## Regras de Negócio
 * RN.01 - Silêncio obrigatório das 23:00 às 7:00.
