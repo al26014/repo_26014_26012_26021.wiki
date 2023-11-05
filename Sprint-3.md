@@ -17,11 +17,11 @@ Descrição de cada caso de uso:
 ## Diagrama de caso de uso de manutenção e gestão dos serviços de excelência (UC3)
 
 ## Regras de Negócio
- RN.01 - Silêncio obrigatório das 23:00 às 7:00.
- RN.02 - Pagamento das mensalidades deve ser efetuado até ao último dia de cada mês, caso haja atraso no pagamento multas poderão ser aplicadas.
- RN.03 - O acesso da residência é restrito a estudantes e funcionários autorizados, visitantes devem registrar-se na recepção.
- RN.04 - Perdas de chaves resulta em uma taxa de substituição.
- RN.05 - O pagamento da manutenção ao técnico só é efetuado após a realização do trabalho.
- RN.06 - O estudante deve ter a opção de comunicar qualquer descontentamento da sua residência.
+* RN.01 - Silêncio obrigatório das 23:00 às 7:00.
+* RN.02 - Pagamento das mensalidades deve ser efetuado até ao último dia de cada mês, caso haja atraso no pagamento multas poderão ser aplicadas.
+* RN.03 - O acesso da residência é restrito a estudantes e funcionários autorizados, visitantes devem registrar-se na recepção.
+* RN.04 - Perdas de chaves resulta em uma taxa de substituição.
+* RN.05 - O pagamento da manutenção ao técnico só é efetuado após a realização do trabalho.
+* RN.06 - O estudante deve ter a opção de comunicar qualquer descontentamento da sua residência.
 
 [[Regressar ao home|Home]]
