@@ -26,8 +26,13 @@ Descrição de cada caso de uso:
 ![UC3](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/f54aa0b0-232d-46d1-9b2d-fbbc1684ff92)
 
 Descrição de cada caso de uso:
-
-
+* UC3.1: Login - Para aceder a qualquer recurso no site, deve ter conta e fazer login.
+* UC3.2: Receber Solicitações de Manutenção - Permite que o técnico receba e gerencie solicitações de manutenção dos estudantes ou do proprietário.
+* UC3.3: Atender Solicitações de Manutenção - Permite que o técnico veja detalhes das solicitações de manutenção.
+* UC3.4: Registar Atividades de Manutenção - Permite que o técnico registe todas as atividades de manutenção realizadas, isto inclui os detalhes sobre o trabalho realizado e quais materiais foram utilizados.
+* UC3.5: Receber Solicitações de Serviços de Excelência - Permite que o técnico receba e gerencie solicitações de de serviços de excelência dos estudantes.
+* UC3.6: Programar e Executar Serviços de Excelência - Permite que o técnico programe e execute os serviços de excelência solicitados.
+* UC3.7: Receber Pagamento - O técnico recebe o pagamento efetuado pelo estudante.
 
 ## Regras de Negócio
 * RN.01 - Regras de comportamento dos estudantes durante a estadia na residência.
