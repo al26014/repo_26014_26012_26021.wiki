@@ -14,10 +14,19 @@ Descrição de cada caso de uso:
 ## Diagrama de caso de uso de gestão de reservas (UC2)
 ![Captura de ecrã 2023-11-05 191506](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/9b717868-561b-47e6-ac24-9c82ca6c8d5b)
 
-
+Descrição de cada caso de uso:
+* UC2.1: Login - Para aceder a qualquer recurso no site, deve ter conta e fazer login.
+* UC2.2: Analisar Reservas - Permite que o proprietário analise as solicitações de reserva antes de tomar ações.
+* UC2.3: Verificar Disponibilidade - Permite que o proprietário verifique a disponibilidade de quartos.
+* UC2.4: Gerenciar Check-in - Permite que o proprietário registe o check-in de estudantes na residência.
+* UC2.5: Gerenciar Check-out - Permite que o proprietário registe o check-out de estudantes na residência.
+* UC2.6: Receber Pagamento - O proprietário recebe o pagamento efetuado pelo estudante.
 
 ## Diagrama de caso de uso de manutenção e gestão dos serviços de excelência (UC3)
 ![UC3](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/f54aa0b0-232d-46d1-9b2d-fbbc1684ff92)
+
+Descrição de cada caso de uso:
+
 
 
 ## Regras de Negócio
