@@ -24,7 +24,7 @@ Descrição de cada caso de uso:
 * RN.05 - O pagamento da manutenção ao técnico só é efetuado após a realização do trabalho.
 * RN.06 - O estudante deve ter a opção de comunicar qualquer descontentamento da sua residência.
 
-## Requisitos Não Funcionais / RNF
+## Requisitos Não Funcionais
 
 * RNF.01: O sistema deve ser capaz de responder dentro de 2 segundos, garantindo uma resposta rápida aos usuários. 
 
