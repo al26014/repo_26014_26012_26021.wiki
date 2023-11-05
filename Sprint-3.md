@@ -22,9 +22,13 @@ Descrição de cada caso de uso:
 
 ## Regras de Negócio
 * RN.01 - Regras de comportamento dos estudantes durante a estadia na residência.
+
 * RN.02 - Pagamento das mensalidades deve ser efetuado até ao último dia de cada mês, caso haja atraso no pagamento multas poderão ser aplicadas.
+
 * RN.03 - O acesso ao website e às informações da residência é restrito a estudante e pessoal autorizado.
+
 * RN.04 - O pagamento da manutenção ao técnico só é efetuado após a realização do trabalho.
+
 * RN.05 - Estudantes podem cancelar reservas sem custos até um determinado prazo antes do check-in, caso estas sejam canceladas após esse prazo custos de cancelamento serão aplicados. 
 
 ## Requisitos Não Funcionais
