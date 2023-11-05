@@ -23,7 +23,8 @@ Descrição de cada caso de uso:
 * UC2.6: Receber Pagamento - O proprietário recebe o pagamento efetuado pelo estudante.
 
 ## Diagrama de caso de uso de manutenção e gestão dos serviços de excelência (UC3)
-![UC3](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/f54aa0b0-232d-46d1-9b2d-fbbc1684ff92)
+![UC3](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/8e9159aa-c478-4148-bf89-b355139fd1b7)
+
 
 Descrição de cada caso de uso:
 * UC3.1: Login - Para aceder a qualquer recurso no site, deve ter conta e fazer login.
