@@ -5,6 +5,9 @@
 ## Gráfico da Arquitetura
 
 ## Casos de Uso
+
+Em baixo estão representados os casos de uso deste projeto. Estes estão organizados por MoSCoW, o qual server para ordenar níveis de prioridade quando toca às funcionalidades do projeto. Estes casos de uso servem de forma a ajudar o desenvolvimento do projeto, pois informam os funcionarios sobre as funcionalidades esperadas e quão importantes cada uma delas é para o funcionamento do software. A partir disto, é possível atribuir mais tempo para as de maior prioridade, enquanto as de mais baixa prioridade podem nem sequer se tornar do projeto no caso da ocorrência de algum imprevisto.
+
 ### Casos de Uso do Cliente
 
 | Caso de Uso | Descrição | Prioridade MoSCoW |
