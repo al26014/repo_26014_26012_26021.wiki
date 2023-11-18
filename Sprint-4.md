@@ -5,6 +5,7 @@
 ## Gráfico da Arquitetura
 
 ## Casos de Uso
+
 <table border="1">
     <tr>
         <td>Caso de Uso</td>
@@ -106,6 +107,7 @@
         <td>Receber Pagamento</td>
         <td>Must</td>
     </tr>
+
 ## Planeamento do Projeto
 
 ## Diagrama de Classes
