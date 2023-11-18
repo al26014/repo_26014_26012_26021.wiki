@@ -12,7 +12,7 @@
         <td>Prioridade MoSCoW</td>
     </tr>
     <tr>
-        <td>UC_1.1</td>
+        <td>UC1.1</td>
         <td>Login</td>
         <td>Must</td>
     </tr>
