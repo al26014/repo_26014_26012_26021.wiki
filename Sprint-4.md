@@ -1,13 +1,13 @@
-#Planeamento Inicial do Projeto
+# Planeamento Inicial do Projeto
 
-##Componentes Técnicos
+## Componentes Técnicos
 
-##Gráfico da Arquitetura
+## Gráfico da Arquitetura
 
-##Casos de Uso
+## Casos de Uso
 
-##Planeamento do Projeto
+## Planeamento do Projeto
 
-##Diagrama de Classes
+## Diagrama de Classes
 
 [[Regressar ao home|Home]]
