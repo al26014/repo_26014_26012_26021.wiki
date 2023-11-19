@@ -50,9 +50,9 @@ Em baixo estão representados os casos de uso deste projeto. Estes estão organi
 ## Roadmap
 | Número de Entrega| Informação de Trabalho Realizado | Data de Entrega |
 |--------------|------------|-------------------|
-| | | |
-| | | |
-| | | |
+| 1ª entrega | | 10 dezembro |
+| 2ª entrega | | 4 fevereiro |
+| 3ª entrega | | 31 março |
 ## Diagrama de Classes
 
 [[Regressar ao home|Home]]
