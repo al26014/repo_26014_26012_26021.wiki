@@ -53,6 +53,9 @@ Em baixo estão representados os casos de uso deste projeto. Estes estão organi
 | 1ª entrega | Registo e login, implementação das funcionalidades de reserva | 10 dezembro |
 | 2ª entrega | Criação do website | 4 fevereiro |
 | 3ª entrega | Entrega dos relatórios | 31 março |
+
 ## Diagrama de Classes
+![Captura de ecrã 2023-11-19 212237](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/97094b77-e49a-4ed7-9d91-2eecf08009be)
+
 
 [[Regressar ao home|Home]]
