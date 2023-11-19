@@ -47,7 +47,7 @@ Em baixo estão representados os casos de uso deste projeto. Estes estão organi
 | UC3.6        | Programar e Executar Serviços de Excelência | Must |
 | UC3.7        | Receber Pagamento | Must             |
 
-## Planeamento do Projeto
+## Roadmap
 | Número de Entrega| Informação de Trabalho Realizado | Data de Entrega |
 |--------------|------------|-------------------|
 | | | |
