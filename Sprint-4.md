@@ -20,9 +20,9 @@ Em baixo estão representados os casos de uso deste projeto. Estes estão organi
 | UC1.1        | Login      | Must              |
 | UC1.2        | Fazer Reserva | Must           |
 | UC1.3        | Cancelar Reserva | Must         |
-| UC1.4        | Modificar Reserva | Must        |
 | UC1.5        | Realizar Pagamento | Must        |
-| UC1.6        | Consultar Reserva | Must        |
+| UC1.6        | Consultar Reserva | Should      |
+| UC1.4        | Modificar Reserva | Should      |
 
 ### Casos de Uso do Administrador
 
@@ -50,9 +50,9 @@ Em baixo estão representados os casos de uso deste projeto. Estes estão organi
 ## Roadmap
 | Número de Entrega| Informação de Trabalho Realizado | Data de Entrega |
 |--------------|------------|-------------------|
-| 1ª entrega | | 10 dezembro |
-| 2ª entrega | | 4 fevereiro |
-| 3ª entrega | | 31 março |
+| 1ª entrega | Registo e login, implementação das funcionalidades de reserva | 10 dezembro |
+| 2ª entrega | Criação do website | 4 fevereiro |
+| 3ª entrega | Entrega dos relatórios | 31 março |
 ## Diagrama de Classes
 
 [[Regressar ao home|Home]]
