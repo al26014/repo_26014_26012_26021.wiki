@@ -48,7 +48,11 @@ Em baixo estão representados os casos de uso deste projeto. Estes estão organi
 | UC3.7        | Receber Pagamento | Must             |
 
 ## Planeamento do Projeto
-
+| Número de Entrega| Informação de Trabalho Realizado | Data de Entrega |
+|--------------|------------|-------------------|
+| | | |
+| | | |
+| | | |
 ## Diagrama de Classes
 
 [[Regressar ao home|Home]]
