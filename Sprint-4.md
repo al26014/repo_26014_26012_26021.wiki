@@ -2,6 +2,11 @@
 
 ## Componentes Técnicos
 
+Os componentes técnicos os quais estarão presentes no nosso software serão:
+* Criptografia e Segurança: Os dados disponiblizados serão guardados com segurança, usufruindo de criptografia para ter a certeza que nenhuma informação sensiva pode ser acedida e para assegurarmos aos nossos clientes que o site o qual irão utilizar é de segurança de modo a ganhar a sua confiança.
+* Interatividade e Funcionalidade: O site irá ser fácil de compreender e trabalhar com, desse modo atraíndo mais clientes. Tão importante como isso é a funcionalidade, o que tem como parte dela a velocidade de resposta e a funcionalidade de todas as componentes as quais estão encorporadas no software.
+* Disponibilidade e Uptime: O site terá de estar disponível em qualquer tipo de Hardware, que tenha internet, o qual o cliente possa vir a usar. A disponibilidade também incorpora o bom funcionamento do site a todos os tempos, indo apenas a baixo em caso de manuntenção ou em casos fora do nosso controlo.
+
 ## Gráfico da Arquitetura
 
 ## Casos de Uso
