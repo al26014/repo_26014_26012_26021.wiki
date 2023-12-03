@@ -57,3 +57,5 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 ![image](https://github.com/al26014/repo_26014_26012_26021/assets/120597526/12fe029c-1bee-4136-a863-b7e50bc9abfd)
 
 # Diagrama de Estado: UC1.2 - Fazer Reserva
+![Diagrama](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/db832d96-d950-4766-9ba1-8e3151461935)
+
