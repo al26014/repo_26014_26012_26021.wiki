@@ -11,45 +11,40 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| | |
-|2| | |
-|3| | |
-|4| | |
-|5| | |
-|6| | |
+|1| Envia Dados Pessoais | Envia dados inválidos|
+|2| Indica check-in | Data de check-in indisponível|
+|3| Indica check-out| Data de check-out indisponível|
+|4| Realiza Pedido||
 
 ### User Stories de Use Case 1.2
-- US 1.2.1: 
-- US 1.2.2:
+- US 1.2.1: Como estudante, quero marcar a minha estadia na residência para uma data específica.
 
 ### Critérios para aceitação do Use Case 1.2
-* 1 - :
-* 2 - :
-* 3 - : 
-* 4 - : 
-* 5 - : 
+* 1 - Envia Dados Pessoais: Os dados têm de ser enviados de forma correta.
+* 2 - Indica check-in: Para realizar check-in terá de ser apresentado ao estudante as datas disponíveis.
+* 3 - Indica check-out: Após indicar o check-in será premitido que o estudante indique a data de check-out desejada.
+* 4 - Realiza Pedido: -Após revisto o pedido, o sistema deverá permitir que o estudante realize o pedido.
+                      -Ao confirmar a reserva o estudante deve receber uma confirmação, caso não haja vagas, o sistema deve notificar o estudante. 
 
-## UC 2.2: Verificar Reserva
+## UC 2.2: Analisar Reserva
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| | |
-|2| | |
-|3| | |
-|4| | |
-|5| | |
-|6| | |
+|1| Analisa informação de possível residente| Pessoa não registada |
+|2| Verifica data check-in | Data de check-in indisponível|
+|3| Verifica data check-out| Data de check-out indisponível|
+|4| Regista reserva | |
+|5| Realiza análise de reservas | |
 
 ### User Stories de Use Case 2.2
-- US 2.2.1: 
-- US 2.2.2:
+- US 2.2.1: Como proprietário, quero analisar e gerir as reservas feitas pelos estudantes. 
 
 ### Critérios para aceitação do Use Case 2.2
-* 1 - :
-* 2 - :
-* 3 - : 
-* 4 - : 
-* 5 - : 
+* 1 - Analisa informação de possível residente: O proprietário deve poder visualizar os dados pessoais e detalhes da reserva.
+* 2 - Verifica data check-in: O proprietário deve poder verificar a data de check-in indicada pelo estudante.
+* 3 - Verifica data check-out:  O proprietário deve poder verificar a data de check-out indicada pelo estudante.
+* 4 - Regista reserva: Após analisar a reserva o proprietário deve poder registar a reserva, confirmando-a.
+* 5 - Realiza análise de reservas: O proprietário deve poder realizar relatórios sobre as reservas para análises futuras.
 
 # Mockup Interface
 ![image](https://github.com/al26014/repo_26014_26012_26021/assets/120597526/2c2a57f7-b661-489d-bdf8-85c2e4e906b7)
