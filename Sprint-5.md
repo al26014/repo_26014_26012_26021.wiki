@@ -51,3 +51,6 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 * 4 - : 
 * 5 - : 
 
+#Mockup Interface
+![image](https://github.com/al26014/repo_26014_26012_26021/assets/120597526/2c2a57f7-b661-489d-bdf8-85c2e4e906b7)
+
