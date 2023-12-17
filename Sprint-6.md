@@ -45,6 +45,9 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 * 2 - Marca data de manutenção: O site terá de apresentar um calendário para marcar a data da manutenção.
 * 3 - Regista atividade de manuntenção: Se a data estiver disponível a manutenção será registada e o estudante será informado acerca do mesmo.
 
+# Mockup Interface
+
+
 ## Mockup para UC1.6
 
 
