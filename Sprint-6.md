@@ -9,6 +9,12 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 ### Narrativa do caso de uso 1.6
 
+| Número de passo | Fluxo Principal | Fluxo Alternativo | 
+|-----------------|--------------|------------|
+|1| ||
+|2| ||
+|3| ||
+|4| ||
 
 
 ### User Stories do caso de uso 1.6
@@ -23,7 +29,12 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 ### Narrativa do caso de uso 3.4
 
-
+| Número de passo | Fluxo Principal | Fluxo Alternativo | 
+|-----------------|--------------|------------|
+|1| ||
+|2| ||
+|3| ||
+|4| ||
 
 ### User Stories do caso de uso 3.4
 
