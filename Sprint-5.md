@@ -28,6 +28,8 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 ## UC 2.2: Analisar Reserva
 
+### Narrativa de Use Case 2.2
+
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
 |1| Analisa informação de possível residente| Pessoa não registada |
