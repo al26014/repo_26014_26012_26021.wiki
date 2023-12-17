@@ -7,7 +7,7 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 ## UC1.2 - Fazer Reserva
 
-### Narrativa de Use Case 1.2
+### Narrativa de Caso de Uso 1.2
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
@@ -16,10 +16,10 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 |3| Indica check-out| Data de check-out indisponível|
 |4| Realiza Pedido||
 
-### User Stories de Use Case 1.2
+### User Stories de Caso de Uso 1.2
 - US 1.2.1: Como estudante, quero marcar a minha estadia na residência para uma data específica.
 
-### Critérios para aceitação do Use Case 1.2
+### Critérios para aceitação do Caso de Uso 1.2
 * 1 - Envia Dados Pessoais: Os dados têm de ser enviados de forma correta.
 * 2 - Indica check-in: Para realizar check-in terá de ser apresentado ao estudante as datas disponíveis.
 * 3 - Indica check-out: Após indicar o check-in será premitido que o estudante indique a data de check-out desejada.
@@ -28,7 +28,7 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 ## UC 2.2: Analisar Reserva
 
-### Narrativa de Use Case 2.2
+### Narrativa de Caso de Uso 2.2
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
@@ -38,10 +38,10 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 |4| Regista reserva | |
 |5| Realiza análise de reservas | |
 
-### User Stories de Use Case 2.2
+### User Stories de Caso de Uso 2.2
 - US 2.2.1: Como proprietário, quero analisar e gerir as reservas feitas pelos estudantes. 
 
-### Critérios para aceitação do Use Case 2.2
+### Critérios para aceitação do Caso de Uso 2.2
 * 1 - Analisa informação de possível residente: O proprietário deve poder visualizar os dados pessoais e detalhes da reserva.
 * 2 - Verifica data check-in: O proprietário deve poder verificar a data de check-in indicada pelo estudante.
 * 3 - Verifica data check-out:  O proprietário deve poder verificar a data de check-out indicada pelo estudante.
