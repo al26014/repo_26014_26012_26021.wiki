@@ -47,6 +47,7 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 # Mockup Interface
 
+![image](https://github.com/al26014/repo_26014_26012_26021/assets/120597526/5f4b9ca0-bef5-49c4-aa58-3dd9d743dfe6)
 
 ## Mockup para UC1.6
 
