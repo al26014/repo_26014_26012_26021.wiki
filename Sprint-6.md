@@ -31,19 +31,21 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| Verifica Pedidos| Não existem pedidos|
-|2| Marca data de manutenção| Data indisponível|
+|1| Indicar Pedido| Pedido não existente|
+|2| Função cumprida| |
+|3| Materiais utilizados| |
 |3| Regista atividade de manuntenção||
 
 ### User Stories do caso de uso 3.4
 
-* US 3.4.1: Como técnico, quero poder registar as atividades a partir de qualquer tipo de dispositivo.
+* US 3.4.1: Como técnico, quero poder registar as atividades cumpridas a partir de qualquer tipo de dispositivo.
 
 ### Critérios para aceitação do caso de uso 3.4
 
-* 1 - Verifica Pedidos: Os pedidos têm todos de ser apresentados e seguindo a ordem cronológica
-* 2 - Marca data de manutenção: O site terá de apresentar um calendário para marcar a data da manutenção.
-* 3 - Regista atividade de manuntenção: Se a data estiver disponível a manutenção será registada e o estudante será informado acerca do mesmo.
+* 1 - Indicar Pedido: O estudante terá de ser avisado em caso do técnico indicar como feita a sua atividade.
+* 2 - Função cumprida: A informação sobre a função cumprida terá ser guardada de forma correta.
+* 3 - Materiais utilizados: A lista de materiais utilizados terá de ser guardada de forma correta.
+* 4 - Regista atividade de manuntenção: A atividade de manuntenção irá ser registada, guardando dentro desta mesma a função e os materiais utilizados.
 
 # Mockup Interface
 
