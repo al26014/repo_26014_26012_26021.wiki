@@ -21,7 +21,9 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 ### Critérios para aceitação do caso de uso 1.6
 
-
+* 1 - Log-in no sistema: O sistema terá de verificar corretamente se a informação de log-in registada sobre o cliente e o log-in submetido são iguais. 
+* 2 - Insere número de reserva: O número de reserva, em caso de estar errado, avisa o estudante à cerca do mesmo.
+* 3 - Verifica detalhes de reserva: Após verificar o número da reserva o site irá ter de mostrar de forma correta os detalhes da reserva ao estudante.
 
 ## UC 3.4: Registar Atividades de Manutenção
 
@@ -39,7 +41,9 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 ### Critérios para aceitação do caso de uso 3.4
 
-
+* 1 - Verifica Pedidos: Os pedidos têm todos de ser apresentados e seguindo a ordem cronológica
+* 2 - Marca data de manutenção: O site terá de apresentar um calendário para marcar a data da manutenção.
+* 3 - Regista atividade de manuntenção: Se a data estiver disponível a manutenção será registada e o estudante será informado acerca do mesmo.
 
 ## Mockup para UC1.6
 
