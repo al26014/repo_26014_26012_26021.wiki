@@ -63,4 +63,7 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 # Diagrama de Sequência: UC3.4 - Registar Atividades de Manutenção
 
+![sprint6](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/f2d3176b-ef31-48b1-b0b6-deb929de1fc5)
+
+
 [[Regressar ao home|Home]]
