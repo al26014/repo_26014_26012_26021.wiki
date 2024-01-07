@@ -11,19 +11,17 @@ Neste desenvolvimento de sprint foram escolhidos dois casos de uso os quais são
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| ||
-|2| ||
-|3| ||
+|1| Insere código de reserva que deseja cancelar|Código de reserva não existente|
+|2| Reserva cancelada||
 
 ### User Stories do caso de uso 1.3
 
-* US 1.3.1: 
+* US 1.3.1: Como estudante, quero puder cancelar a reserva 
 
 ### Critérios para aceitação do caso de uso 1.3
 
-* 1 -  
-* 2 - 
-* 3 - 
+* 1 - A informação da reserva tem de ser corretamente removida da base de dados
+* 2 - O quarto o qual tinha sido reservado tem de voltar a estar disponível
 
 ## UC 1.5: Modificar Reserva
 
@@ -31,21 +29,19 @@ Neste desenvolvimento de sprint foram escolhidos dois casos de uso os quais são
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| | |
-|2| | |
-|3| | |
+|1| Escolhe reserva a qual quer modificar| |
+|2| Realiza modificação dos dados os quais deseja| |
+|3| Dados da reserva são alterados| |
 |4| | |
 
 ### User Stories do caso de uso 1.5
 
-* US 1.5.1:
+* US 1.5.1: Como estudante, quero puder modificar a reserva
 
 ### Critérios para aceitação do caso de uso 1.5
 
-* 1 - 
-* 2 - 
-* 3 - 
-* 4 - 
+* 1 - A modificação tem de ser corretamente guardada na base de dados
+* 2 - A informação prévia da reserva tem de ser removida
 
 # Mockup Interface
 
