@@ -11,8 +11,8 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| Log-in no sistema| Log-in inválido|
-|2| Insere número de reserva| Número de reserva inválido|
+|1| Log-in no sistema| Caso o log-in seja inválido, é oferecido ao utilizador a habilidade de alterar a sua palavra-passe|
+|2| Insere número de reserva| Caso o número da reserva seja inválido, irá ser verificada as reservas a partir da informação do estudante|
 |3| Verifica detalhes de reserva||
 
 ### User Stories do caso de uso 1.6
@@ -31,9 +31,9 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| Indicar Pedido| Pedido não existente|
-|2| Função cumprida| |
-|3| Materiais utilizados| |
+|1| Indicar Pedido| Caso o pedido não exista, serão indicados os pedidos os quais existem para escolher a partir desses|
+|2| Função cumprida| Caso haja problemas a guardar a informação respetiva à função cumprida, será inserido na base de dados uma mensagem de erro default|
+|3| Materiais utilizados| Caso os materiais utilizados não estejam na base de dados, permita que estes sejam adicinados|
 |3| Regista atividade de manuntenção||
 
 ### User Stories do caso de uso 3.4
