@@ -23,8 +23,8 @@ Em baixo estão representados os casos de uso deste projeto. Estes estão organi
 | UC1.1        | Login      | Must              |
 | UC1.2        | Fazer Reserva | Must           |
 | UC1.3        | Cancelar Reserva | Must         |
-| UC1.5        | Realizar Pagamento | Must        |
-| UC1.4        | Modificar Reserva | Should      |
+| UC1.4        | Realizar Pagamento | Must        |
+| UC1.5        | Modificar Reserva | Should      |
 | UC1.6        | Consultar Reserva | Should      |
 
 ### Casos de Uso do Administrador
