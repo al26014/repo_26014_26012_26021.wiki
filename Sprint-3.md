@@ -5,11 +5,11 @@
 
 Descrição de cada caso de uso:
 * UC1.1: Login - Para aceder a qualquer recurso no site, deve ter conta e fazer login.
-* UC1.2: Fazer Reserva - Permite que o estudante faça uma reserva na residência.
-* UC1.3: Cancelar Reserva - Permite que o estudante cancele uma reserva existente.
-* UC1.4: Modificar Reserva - Permite que o estudante modifique uma reserva existente.
-* UC1.5: Realizar Pagamento - Permite que o estudante pague pelas reservas e pedidos de manutenção realizados.
-* UC1.6: Consultar Reserva - Permite que o estudante consulte detalhes da reserva existente.
+* UC1.2: Fazer Reserva - Permite que o estudante se registe utilizando os seus dados, depois poderá escolher as suas datas de check-in e check-out, após a reserva estar concluída será atríbuido um código à reserva.
+* UC1.3: Cancelar Reserva - Permite que o estudante cancele uma reserva existente a partir do código desta.
+* UC1.4: Modificar Reserva - Permite que o estudante modifique uma reserva existente através do seu código, podendo alterar apenas as partes desejadas.
+* UC1.5: Realizar Pagamento - Permite que o estudante escolha um método de pagamento (MBWAY, Transferência bancária, Cartão VISA, etc.)  para pagar pelas reservas e pedidos de manutenção realizados.
+* UC1.6: Consultar Reserva - Permite que o estudante consulte detalhes da reserva existente a partir do código de reserva.
 
 ## Diagrama de caso de uso de gestão de reservas (UC2)
 ![Captura de ecrã 2023-11-05 191506](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/9b717868-561b-47e6-ac24-9c82ca6c8d5b)
@@ -30,7 +30,7 @@ Descrição de cada caso de uso:
 * UC3.1: Login - Para aceder a qualquer recurso no site, deve ter conta e fazer login.
 * UC3.2: Receber Solicitações de Manutenção - Permite que o técnico receba e gerencie solicitações de manutenção dos estudantes ou do proprietário.
 * UC3.3: Atender Solicitações de Manutenção - Permite que o técnico veja detalhes das solicitações de manutenção.
-* UC3.4: Registar Atividades de Manutenção - Permite que o técnico registe todas as atividades de manutenção realizadas, isto inclui os detalhes sobre o trabalho realizado e quais materiais foram utilizados.
+* UC3.4: Registar Atividades de Manutenção - Permite que o técnico registe todas as atividades de manutenção realizadas, isto inclui os detalhes sobre o trabalho realizado e quais materiais foram utilizados e a quantidade dos mesmos.
 * UC3.5: Receber Solicitações de Serviços de Excelência - Permite que o técnico receba e gerencie solicitações de de serviços de excelência dos estudantes.
 * UC3.6: Programar e Executar Serviços de Excelência - Permite que o técnico programe e execute os serviços de excelência solicitados.
 * UC3.7: Receber Pagamento - O técnico recebe o pagamento efetuado pelo estudante.
