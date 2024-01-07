@@ -58,7 +58,7 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 ## Mockup para UC3.4
 
-![image](https://github.com/al26014/repo_26014_26012_26021/assets/120597526/34f78a61-3b8d-42f5-8198-2e60cab676d8)
+![image](https://github.com/al26014/repo_26014_26012_26021/assets/120597526/95f25828-98af-49c9-a5b1-079e3a456ad7)
 
 
 # Diagrama de Sequência: UC3.4 - Registar Atividades de Manutenção
