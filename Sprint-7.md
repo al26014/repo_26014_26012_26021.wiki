@@ -59,6 +59,8 @@ Neste desenvolvimento de sprint foram escolhidos dois casos de uso os quais são
 
 # Diagrama de Sequência: UC1.3 - Cancelar Reserva
 
+![Captura de ecrã 2024-01-07 180902](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/b73a28dc-3b3a-48e5-a1ff-ad34e2737e53)
+
 
 
 
