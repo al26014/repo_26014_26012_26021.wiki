@@ -11,12 +11,12 @@ Neste desenvolvimento de sprint foram escolhidos dois casos de uso os quais são
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| Insere código de reserva que deseja cancelar|Código de reserva não existente|
+|1| Insere código de reserva que deseja cancelar| Caso o número da reserva seja inválido, irá ser verificada as reservas a partir da informação do estudante|
 |2| Reserva cancelada||
 
 ### User Stories do caso de uso 1.3
 
-* US 1.3.1: Como estudante, quero puder cancelar a reserva 
+* US 1.3.1: Como estudante, quero puder ter acesso aos códigos de reserva os quais me pertencem a partir da página de cancela de reserva
 
 ### Critérios para aceitação do caso de uso 1.3
 
@@ -29,14 +29,13 @@ Neste desenvolvimento de sprint foram escolhidos dois casos de uso os quais são
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| Escolhe reserva a qual quer modificar| |
-|2| Realiza modificação dos dados os quais deseja| |
+|1| Escolhe a reserva que quer modificar| Caso o número da reserva seja inválido, irá ser verificada as reservas a partir da informação do estudante|
+|2| Realiza modificação dos dados os quais deseja| Caso a modificação resulte num erro ela irá retornar ao valor anterior|
 |3| Dados da reserva são alterados| |
-|4| | |
 
 ### User Stories do caso de uso 1.5
 
-* US 1.5.1: Como estudante, quero puder modificar a reserva
+* US 1.5.1: Como estudante, quero puder modificar apenas certas partes da reserva sem ter de reescrever tudo outra vez
 
 ### Critérios para aceitação do caso de uso 1.5
 
