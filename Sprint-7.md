@@ -44,16 +44,15 @@ Neste desenvolvimento de sprint foram escolhidos dois casos de uso os quais são
 
 # Mockup Interface
 
-
+![image](https://github.com/al26014/repo_26014_26012_26021/assets/120597526/9cef849a-f1cd-41e9-9d40-cc09c2798e11)
 
 ## Mockup para UC1.3
 
-
-
+![image](https://github.com/al26014/repo_26014_26012_26021/assets/120597526/b2ee1588-b596-4859-b49a-79412805387a)
 
 ## Mockup para UC1.5
 
-
+![image](https://github.com/al26014/repo_26014_26012_26021/assets/120597526/41d0e0e1-9c24-44e4-bf0d-46c5ac529707)
 
 
 # Diagrama de Sequência: UC1.3 - Cancelar Reserva
