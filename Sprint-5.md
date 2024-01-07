@@ -11,9 +11,9 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| Envia Dados Pessoais | Envia dados inválidos|
-|2| Indica check-in | Data de check-in indisponível|
-|3| Indica check-out| Data de check-out indisponível|
+|1| Envia Dados Pessoais | Caso os dados pessoais não sejam enviados com sucesso, ele pede ao utilizador para os enviar outra vez|
+|2| Indica check-in | Caso a data de check-in seja indisponível, o utilizador será pedido para a selecionar outro dia|
+|3| Indica check-out| Caso a data de check-out seja indisponível, o utilizador será pedido para a selecionar outro dia|
 |4| Realiza Pedido||
 
 ### User Stories de Caso de Uso 1.2
@@ -32,9 +32,9 @@ Destacam-se dois casos de uso de extrema importância e alta prioridade, pois de
 
 | Número de passo | Fluxo Principal | Fluxo Alternativo | 
 |-----------------|--------------|------------|
-|1| Analisa informação de possível residente| Pessoa não registada |
-|2| Verifica data check-in | Data de check-in indisponível|
-|3| Verifica data check-out| Data de check-out indisponível|
+|1| Analisa informação de possível residente| Caso a informação não esteja correta, informar o estudante que é necessária uma correção|
+|2| Verifica data check-in | Caso a data esteja ocupada, informar o estudante sobre o tal|
+|3| Verifica data check-out| Caso a data esteja ocupada, informar o estudante sobre o tal|
 |4| Regista reserva | |
 |5| Realiza análise de reservas | |
 
