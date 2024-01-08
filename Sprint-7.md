@@ -62,6 +62,9 @@ Neste desenvolvimento de sprint foram escolhidos dois casos de uso os quais são
 
 ## Diagrama de Classes 
 
+![Captura de ecrã 2023-11-19 212625](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/40ee6b45-f7cc-4a5e-a039-71f2e065564d)
+
+
 
 
 
