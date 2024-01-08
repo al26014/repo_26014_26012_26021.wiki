@@ -60,6 +60,9 @@ Neste desenvolvimento de sprint foram escolhidos dois casos de uso os quais são
 ![Captura de ecrã 2024-01-07 180902](https://github.com/al26014/repo_26014_26012_26021/assets/121576969/b73a28dc-3b3a-48e5-a1ff-ad34e2737e53)
 
 
+## Diagrama de Classes 
+
+
 
 
 [[Regressar ao home|Home]]
